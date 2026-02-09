@@ -26,3 +26,14 @@ R CMD check succeeded
 
 
 # Task 2
+
+![](Task_2.png)
+
+# Task 3
+
+```{r}
+
+
+
+```
+
